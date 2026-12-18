@@ -1,0 +1,3 @@
+Stock Portfolio
+{'AAPL': 6, 'TSLA': 5, 'GOOGL': 3, 'MSFT': 3}
+Total Investment: 3950
